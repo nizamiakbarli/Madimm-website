@@ -1,0 +1,430 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Ren</title>
+        <meta charset="UTF-8">
+        <!-- Bootstrap CSS -->
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+        <link rel="stylesheet" href="index.css">
+        <link rel="icon" type="image/png" href="photos-gallery/icon.png">
+        <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+    </head>
+    <body>
+      <div id="cheerLayer" class="cheer-layer d-none" aria-hidden="true">
+        <div class="cheer-banner">
+          🎉 Happy Birthday to Madulyam! 🎂❤️
+          <div class="cheer-sub">Make a wish… then explore 😄</div>
+        </div>
+        <div id="floaties" class="floaties"></div>
+      </div>
+      <div id="letterOverlay" class="letter-overlay">
+        <div class="letter-card">
+          <h2>To Madulyammm❤️🎂</h2>
+          <p>
+            I made this little website for you…<br>
+            There’s something inside.
+          </p>
+          <button id="openBtn" class="open-btn">Open</button>
+        </div>
+      </div>
+
+      <div id="siteContent" class="site-hidden">
+        <header class="topbar">
+            <a href="index.html"><b>Home</b></a>
+            <a href="about.html"><b>Read</b></a>
+            <a href="gallery.html"><b>Gallery</b></a>
+            <a href="gift.html"><b>Gift</b></a>
+        </header>
+        <section class="header-container">
+            <div class="header-birthday">
+            Happy Birthday to Most Divine Goddes in the world🎂❤️
+            </div>
+            <div class="small-text-birthday">
+                I have created and designed this website for my lovely baby Madulyam
+                for her birthday - 20 July 2008.
+                <br>
+                In this page, you will see several cards with pictures and titles.
+                <br>
+                The theme of this website is <b>10 things I love about you</b>.
+                When you click the “Read More” button on each card,
+                you’ll find something I wrote just for you.
+                <br>Moreover, in the header, on top of the website, you will see some buttons(gallery, read, gift), they are also pages dedicated for you.
+            </div>
+        </section>
+        <div class="quote-section">
+            <div class="quote-box">
+            <p id="quote-text">
+                &quot;To have been loved so deeply, even though the person who loved is gone, will give us some protection forever.&quot;
+            </p>
+        </div>
+        </div>
+        <section class="content-cards">
+            <div class="cards-container-line1">
+                <div class="card" style="width: 22rem;">
+                    <div class="card-body">
+                        <h5 class="card-title"><b>How caring you are</b></h5>
+                        <p class="card-text">Sometimes I think that how lucky I am to have such a caring person in my life. Actually this is a treat that I loved about you when we were still friends. Seeing you noticing things and caring about them when nobody did, really made me feel full of love. </p>
+                        <a href="#" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#cardModal1">Read more</a>
+                    </div>
+                </div>
+                <div class="card" style="width: 22rem;">
+                    <div class="card-body">
+                        <h5 class="card-title"><b>Your emotional intelligence</b></h5>
+                        <p class="card-text">My baby is the most emotionally invested and intelligent person I have ever seen and talked to. I am amazed of my beauty's ability to perceive, understand, and use emotions in a most positive way even in the situations that is hard to do.
+                        </p>
+                        <a href="#" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#cardModal2">Read more</a>
+                    </div>
+                </div>
+                <div class="card" style="width: 22rem;">
+                    <div class="card-body">
+                        <h5 class="card-title"><b>Your funny asf Humor</b></h5>
+                        <p class="card-text">I could say that this 11 month is the time that I laughed my ass of the most THANKS to my baby. Being with you while you punch me and hold on to me while laughing can be the happiest and most memorable moments that we had together. 
+                          </p>
+                        <a href="#" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#cardModal3">Read more</a>
+                    </div>
+                </div>
+                </div>
+                <div class="cards-container-line2">
+                    <div class="card" style="width: 22rem;">
+                        <div class="card-body">
+                            <h5 class="card-title"><b>Your personal style and authenticity</b></h5>
+                            <p class="card-text">I have seen a lot of people, but I have never seen a person that stays this true to herself. I am just in love with your thinking style, your decisions, your words, your ideas, and your point of view of the world. This one really makes you shine, stand out, and sparkle around the people I know. 
+                            </p>
+                            <a href="#" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#cardModal4">Read more</a>
+                        </div>
+                    </div>
+                    <div class="card" style="width: 22rem;">
+                        <div class="card-body">
+                            <h5 class="card-title"><b>How you make me feel</b></h5>
+                            <p class="card-text">I want to talk a little bit about how you make me feel my baby. I can't describe in words how positive, incredible, and perfect you make me feel. You just know what words to say at the very right moment. No matter how I feel at the very end of our conversation with you makes me feel like happiest man in the world. Thank you for never leaving my side my canimm.
+                            </p>
+                            <a href="#" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#cardModal5">Read more</a>
+                        </div>
+                    </div>
+                    <div class="card" style="width: 22rem;">
+                        <div class="card-body">
+                            <h5 class="card-title"><b>Integrating me to your life</b></h5>
+                            <p class="card-text"> They say sharing is caring, in that sense oversharing is overcaring in a good way. I am so glad that I am part of your life, I feel just as happy as you when you share everything with me. I would listen to you for hours and gossip with you for days. God it is so interesting hearing a tea from you🙈🙈🙈🤏🏻🤏🏻🤏🏻
+                            </p>
+                            <a href="#" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#cardModal6">Read more</a>
+                        </div>
+                    </div>
+                    </div>
+                    <div class="cards-container-line3">
+                        <div class="card" style="width: 22rem;">
+                            <div class="card-body">
+                                <h5 class="card-title"><b>Your beautiful brown eyes</b></h5>
+                                <p class="card-text">
+                                  Making this list and not including your eyes would be a crime. Firstly I love your shiny eyes, Secondly I am in love with those divine eyes. I could literally stare into them for years without even blinking. They are so incredibly beautiful that it pushes me to yourself. They are like a gravity and I am like an apple fallling from the tree to the newton's head.   </p>
+                                <a href="#" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#cardModal7">Read more</a>
+                            </div>
+                        </div>
+                        <div class="card" style="width: 22rem;">
+                            <div class="card-body">
+                                <h5 class="card-title"><b>Your outstanding cute smile</b></h5>
+                                <p class="card-text">This 3 squares admires your unique beauty. One of the things that add more beauty to your goddes self is your irreplacable lovely smile. Your smile is my smile baby. That smile is what keeps me up everyday, makes me happy everyday, and the reason I try.
+                                </p>
+                                <a href="#" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#cardModal8">Read more</a>
+                            </div>
+                        </div>
+                        <div class="card" style="width: 22rem;">
+                            <div class="card-body">
+                                <h5 class="card-title"><b>Your straight, long, and parfumed soft hair and your pink cheeks</b></h5>
+                                <p class="card-text">I never understood how can I person be peacefull when they just sit and don't talk until I sat next to you and moved my fingers through your hair. It feels soft and feels like a heaven, touching feels so relaxing. BUT, my favourite part is your cheeks. I just love messing with them and kissing them.
+                                </p>
+                                <a href="#" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#cardModal9">Read more</a>
+                            </div>
+                        </div>
+                        </div>
+                    <div class="cards-container-line4">
+                        <div class="card" style="width: 22rem;">
+                            <div class="card-body">
+                                <h5 class="card-title"><b>Simply, YOU</b></h5>
+                                <p class="card-text"> I LOVE YOU
+                                 
+                                </p>
+                                <a href="#" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#cardModal10">Read more</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="modal fade" id="cardModal1" tabindex="-1" aria-hidden="true">
+                        <div class="modal-dialog modal-dialog-centered modal-lg">
+                          <div class="modal-content">
+                            <div class="modal-header">
+                              <h5 class="modal-title">Caring without asking</h5>
+                              <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                            </div>
+                      
+                            <!-- BURDAN ASAGIDAKILAR READ MORELAR DI-->
+                            <!-- BURDAN ASAGIDAKILAR READ MORELAR DI-->
+                            <!-- BURDAN ASAGIDAKILAR READ MORELAR DI-->
+                            <div class="modal-body">
+                              <p>
+                               I still remember how you cared about me when guys dumped me after the football game. You saw that I was sad and so burnout, but you didn't leave me like that. You boosted my mood up, made me feel seen, hugged me with your words, and showed that you care when nobody else was there for me. It is something that I will never forget my love. I appreciate you for being by my side when it is hard for me❤️  </p>
+                            </div>
+                      
+                            <div class="modal-footer">
+                              <button type="button" class="btn btn-primary" data-bs-dismiss="modal">Close</button>
+                            </div>
+                          </div>
+                        </div>
+                      </div>
+                    <div class="modal fade" id="cardModal2" tabindex="-1" aria-hidden="true">
+                        <div class="modal-dialog modal-dialog-centered modal-lg">
+                          <div class="modal-content">
+                            <div class="modal-header">
+                              <h5 class="modal-title">Thanks to your intelligence!</h5>
+                              <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                            </div> Sometimes we can not agree on some things or argue over stupid things, however there hasn't been a day when we did not solve it with the help of your emotional intelligence. I Love how you try to explain to me, teach me, and make it clear for me everytime for us to be better and happy. Thank you for being patient and understanding with me my baby🙈
+                      
+                            <div class="modal-body">
+                              <p>
+                                </p>
+                            </div>
+                      
+                            <div class="modal-footer">
+                              <button type="button" class="btn btn-primary" data-bs-dismiss="modal">Close</button>
+                            </div>
+                          </div>
+                        </div>
+                      </div>
+                    <div class="modal fade" id="cardModal3" tabindex="-1" aria-hidden="true">
+                        <div class="modal-dialog modal-dialog-centered modal-lg">
+                          <div class="modal-content">
+                            <div class="modal-header">
+                              <h5 class="modal-title">Hilarious moment</h5>
+                              <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                            </div>
+                      
+                            <div class="modal-body">
+                              <p>Firstly by the way while I am typing this you texted me that "aydaa im so funny ee" YES ABSOLUTELY. Remember how we died of laughter to you sap sup tapicka? I still remember how you held my arm while crying of laughter, how we cried at the secondcup, how we screamed at seabreeze and many more each following day. Thank you for being the reason I smile.</p>
+                            </div>
+                      
+                            <div class="modal-footer">
+                              <button type="button" class="btn btn-primary" data-bs-dismiss="modal">Close</button>
+                            </div>
+                          </div>
+                        </div>
+                      </div>
+                    <div class="modal fade" id="cardModal4" tabindex="-1" aria-hidden="true">
+                        <div class="modal-dialog modal-dialog-centered modal-lg">
+                          <div class="modal-content">
+                            <div class="modal-header">
+                              <h5 class="modal-title">My Genius</h5>
+                              <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                            </div>
+                      
+                            <div class="modal-body">
+                              <p>My everything, I don't know how to say this actually, but sometimes when I hear the words coming out of your mouth and understand the thoughts that you have in your mind makes me think how smartly and correctly you are thinking. They literally change my point of view of the world. Actually I am a very stubborn person, in contrast when I am with you it really changes. It gets more logical, more realistic, and more lovely after listening to you. You make me realize that there is much more to the world than what I see, simply you broaden my vision. One of the reasons I lovee you soo much❤️</p>
+                            </div>
+                      
+                            <div class="modal-footer">
+                              <button type="button" class="btn btn-primary" data-bs-dismiss="modal">Close</button>
+                            </div>
+                          </div>
+                        </div>
+                      </div>
+                    <div class="modal fade" id="cardModal5" tabindex="-1" aria-hidden="true">
+                        <div class="modal-dialog modal-dialog-centered modal-lg">
+                          <div class="modal-content">
+                            <div class="modal-header">
+                              <h5 class="modal-title">Caring about my feelings</h5>
+                              <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                            </div>
+                      
+                            <div class="modal-body">
+                              <p>My ureyimm, I love how you comfort me and make me feel completely safe. When I talk with you I feel a sense of belonging, I feel like I am in the place where I wanna be. It feels like you are hugging me and talking to me while going through my hair with your fingers. You are my happines, you are my fun, and you are my lovee. </p>
+                            </div>
+                      
+                            <div class="modal-footer">
+                              <button type="button" class="btn btn-primary" data-bs-dismiss="modal">Close</button>
+                            </div>
+                          </div>
+                        </div>
+                      </div>
+                    <div class="modal fade" id="cardModal6" tabindex="-1" aria-hidden="true">
+                        <div class="modal-dialog modal-dialog-centered modal-lg">
+                          <div class="modal-content">
+                            <div class="modal-header">
+                              <h5 class="modal-title">My Life</h5>
+                              <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                            </div>
+                      
+                            <div class="modal-body">
+                              <p>Seeing that you want to talk about everything with me makes me delighted. Letting me to join your life and be aware of everything is so lovely to me. A person would not easily let a person into their own life outside of relationship, but I feel a sense of belonging in every corner of your life. Your friends know, Jamilya xanim knows, We even hangout with Yuska the little brother. Seeing this really makes me feel like I am part of your life. Including me in your social life, education, friends circle, and your everyday life makes me feel loved and around you. Thank you for making me feel like this I owe so much to you my baby.
+                              </p>
+                            </div>
+                      
+                            <div class="modal-footer">
+                              <button type="button" class="btn btn-primary" data-bs-dismiss="modal">Close</button>
+                            </div>
+                          </div>
+                        </div>
+                      </div>
+                    <div class="modal fade" id="cardModal7" tabindex="-1" aria-hidden="true">
+                        <div class="modal-dialog modal-dialog-centered modal-lg">
+                          <div class="modal-content">
+                            <div class="modal-header">
+                              <h5 class="modal-title">Eyes, they never lie CHICO</h5>
+                              <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                            </div>
+                      
+                            <div class="modal-body">
+                              <p>Do I even need to explain your stunning, sparkling, shining, gorgeous, and spectrum breaking eyes? When I look into them I see kindness, sweetness, happines, future, and eternal love. I am a number 1 fan of your beauty, specially your eyes. I am never taking my eyes of that eyes. Your eyes remind me of our good memories and the amazing, fun, chill, lovely times that we are gonna have in the future togoether. Eyes would never lie, our eyes when we look at each other sparkle with full of love. I love your mesmerizing eyes honey😍
+                              </p>
+                            </div>
+                      
+                            <div class="modal-footer">
+                              <button type="button" class="btn btn-primary" data-bs-dismiss="modal">Close</button>
+                            </div>
+                          </div>
+                        </div>
+                      </div>
+                    <div class="modal fade" id="cardModal8" tabindex="-1" aria-hidden="true">
+                        <div class="modal-dialog modal-dialog-centered modal-lg">
+                          <div class="modal-content">
+                            <div class="modal-header">
+                              <h5 class="modal-title">Die for that smile</h5>
+                              <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                            </div>
+                      
+                            <div class="modal-body">
+                              <p>I would do everything just to see you smile. I mean they are right when they say "happpy wife, happy life". I am so happy seeing my lovely baby smile in a cute way. Trying everything in my power to see that smile is my number one priority. I would kill, I would die for that. It is the reason that pushes me to be a better person and better partner everyday. May that smile never come off your face my soulmate🙂
+                              </p>
+                            </div>
+                      
+                            <div class="modal-footer">
+                              <button type="button" class="btn btn-primary" data-bs-dismiss="modal">Close</button>
+                            </div>
+                          </div>
+                        </div>
+                      </div>  
+                    <div class="modal fade" id="cardModal9" tabindex="-1" aria-hidden="true">
+                        <div class="modal-dialog modal-dialog-centered modal-lg">
+                          <div class="modal-content">
+                            <div class="modal-header">
+                              <h5 class="modal-title">Just one word, BEAUTIFUL</h5>
+                              <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                            </div>
+                      
+                            <div class="modal-body">
+                              <p>My beautiful, feelings that evoke in me when I play with your hair and kiss your cheeks is something makes me feel like I am already in the heaven. It feels like home, my safe place, my peace. I know you like when I pull your cheeks and then kiss them. It soooo cutee and sweett of uss. I miss you while typing thiss. 
+                                </p>
+                            </div>
+                      
+                            <div class="modal-footer">
+                              <button type="button" class="btn btn-primary" data-bs-dismiss="modal">Close</button>
+                            </div>
+                          </div>
+                        </div>
+                      </div>
+                    <div class="modal fade" id="cardModal10" tabindex="-1" aria-hidden="true">
+                        <div class="modal-dialog modal-dialog-centered modal-lg">
+                          <div class="modal-content">
+                            <div class="modal-header">
+                              <h5 class="modal-title">My one and only one</h5>
+                              <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                            </div>
+                      
+                            <div class="modal-body">
+                              <p>My Love for you would never fit into words. I could read all the books and vocabularies in the world and yet they won't be enough to describe my love for you. I could list a thousand reasons why I love you, write a book about why I love you, and give a whole hour of speech about how I love you. You are the best thing happened to me in this life. I love your for you, I love you for being yourself. These are just 10 of the 1000 reasons why I love you baby. Thank you for giving me this much reasons to love you my everything❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️
+
+                              </p>
+                            </div>
+                      
+                            <div class="modal-footer">
+                              <button type="button" class="btn btn-primary" data-bs-dismiss="modal">Close</button>
+                            </div>
+                          </div>
+                        </div>
+                      </div>    
+                    </div>   
+        </section>
+      </div>
+      <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+      <script>
+        const overlay = document.getElementById("letterOverlay");
+        const content = document.getElementById("siteContent");
+        const btn = document.getElementById("openBtn");
+      
+        const OVERLAY_KEY = "hasSeenLetterOverlay";
+      
+        // Check if this is first visit
+        const hasSeenOverlay = localStorage.getItem(OVERLAY_KEY);
+      
+        if (hasSeenOverlay) {
+          // Not first time → skip overlay
+          overlay.style.display = "none";
+          content.classList.remove("site-hidden");
+        } else {
+          // First time → show overlay
+          document.body.classList.add("no-scroll");
+        }
+      
+        btn.addEventListener("click", () => {
+          // Mark overlay as seen
+          localStorage.setItem(OVERLAY_KEY, "true");
+      
+          // Show site
+          overlay.classList.add("hide");
+          content.classList.remove("site-hidden");
+          document.body.classList.remove("no-scroll");
+      
+          // Confetti AFTER opening
+          if (typeof confetti !== "function") return;
+      
+          confetti({
+            particleCount: 40,
+            spread: 70,
+            startVelocity: 25,
+            origin: { x: 0.5, y: 0.25 }
+          });
+      
+          const end = Date.now() + 3500;
+          const timer = setInterval(() => {
+            if (Date.now() > end) {
+              clearInterval(timer);
+              return;
+            }
+      
+            confetti({
+              particleCount: 6,
+              spread: 60,
+              startVelocity: 18,
+              ticks: 200,
+              origin: { x: Math.random(), y: 0.1 }
+            });
+          }, 450);
+        });
+      </script>
+        <script>
+            const quotes = [
+                '"If I am losing now, but I am winning late. That is all I want."' , 
+                '"I do not regret for things that happened in the past, I believe things that is going to happen in future."' ,
+                '"Real loser is somebody that so afraid of not winning, they do not even try, and I try, right? I guess."',
+                '"The stories we love best live in us forever."',
+                '"Are good things going to happen? Yeah, but we will never know when."' ,
+                '"Loyality is two-way street, if I am asking from you, then you are getting it from me."' ,
+                '"After all this time? Always."' 
+            ];
+        
+            let index = 0;
+            const quoteText = document.getElementById("quote-text");
+        
+            setInterval(() => {
+                // fade out
+                quoteText.style.opacity = 0;
+        
+                setTimeout(() => {
+                    index = (index + 1) % quotes.length;
+                    quoteText.textContent = quotes[index];
+                    // fade in
+                    quoteText.style.opacity = 1;
+                }, 1000);
+        
+            }, 9000); // 18 seconds (you can change this)
+        </script>        
+        
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    </body>
+</html>
